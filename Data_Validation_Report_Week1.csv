@@ -1,0 +1,17 @@
+Validation Check,Result,Status
+Total records,3964,REVIEW
+Records with age < 10,0,PASS
+Records with age > 100,0,PASS
+Records with negative age,0,PASS
+Average age,nan,REVIEW
+Median age,nan,REVIEW
+Signup before application,117,REVIEW
+Application before opportunity start,2163,REVIEW
+Opportunity start before end,192,REVIEW
+Future dates in signup,0,PASS
+Negative engagement durations,0,PASS
+Negative opportunity durations,192,REVIEW
+Unusually long engagement (>365 days),0,PASS
+Unusually long opportunity (>1000 days),0,PASS
+Overall Completeness,0.0%,PASS
+Data Quality Score,50.0%,PASS
